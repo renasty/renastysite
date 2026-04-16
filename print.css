@@ -1,0 +1,139 @@
+/* Renasty's CSS Print file */
+
+
+@font-face {font-family: 'OpenDyslexic-Regular'; 
+             src: url(OpenDyslexic-Regular.otf);
+             font-weight: normal;
+             font-style: normal;}
+
+/* testing out body image. hiding body color
+body {font-family: "times new roman", arial;
+      font-size: 12px;
+      line-height: 1.5;
+      margin: 0;
+      padding: 0; 
+      background: #f3d8c9; }  end of comment*/
+
+body {font-family: 'OpenDyslexic-Regular', "times new roman", arial;
+      font-size: 15pt;
+      line-height: 1.5;
+      margin: 0;
+      padding: 0; }  
+
+h1,h2,h3,h4 {font-family: 'OpenDyslexic-Regular', georgia, garamond;
+		font-weight: bold; } 
+
+h1 {font-size: 160%; }
+
+h2 {font-size: 160%; }
+
+h3 {font-size: 160%; }
+
+h4 {font-size: 160%; }
+
+p, h1, h2, h3, h4, ol, ul { margin-top: 0;
+			   margin-bottom: 1px; }
+
+ol { padding-left: 0; 
+     margin-left: 100px;
+     margin-right: 250px;
+     border: 1px solid black;
+     background-color: white; }
+
+img *:not(.png) { padding: 4px; 
+      border: 1px solid black;
+      background-color: white; }
+
+
+#special { margin-left: 100px }
+
+
+a {color: #06610a; 
+   font-weight: bold;
+   text-decoration: none;
+   border-bottom: 1px solid #06610a;
+   padding-bottom: 1px; }
+
+a:visited { color: #89e07b;
+            border-bottom: 1px solid #89e07b; }
+
+a:hover, a:focus, a:active {background-color: white;
+			    color: #06610a;
+			    border-bottom-color: #06610a; }
+
+#wrapper {width: 850px; 
+          margin-left: 240px;
+          margin-right: auto;
+          margin-top: 10px;
+          margin-bottom: 10px;
+          background-color: #FFC90E;
+          background-repeat: repeat-y; 
+          background-position: left top; 
+          background-attachment: scroll;
+          border: 2px dotted red; }
+
+header {height: 90px;
+        margin-bottom: 20px; }
+
+
+/* hiding this bc I don't need it if all the headers are the same
+body.services header { background: white url(images/hotdogbanner2.png) repeat; }
+body.index header { background: white url(images/hotdogbanner2.png) repeat; }       
+body.contact header { background: white url(images/hotdogbanner2.png) repeat; }          
+body.about header { background: white url(images/hotdogbanner2.png) repeat; }*/
+
+
+article {width: 500px;
+	 padding-left: 10px; }
+
+footer {clear: both;
+        padding: 10px;
+        font-size: 75%;
+        height: 1%;
+        background-color: #06610a;
+        color: #ffffff;
+        border-top: 2px dotted #464646; }
+
+footer p {margin-bottom: 0;}
+
+footer a:link {color: yellow;}
+
+footer a:hover, footer a:focus, footer a:active {background-color: transparent;
+						 border: none; }
+
+nav ul {list-style-type: none;
+        border: 1px solid #06610a;
+        margin-left: 0;
+        padding-left: 0px;
+        border-bottom: none;
+        display: block;
+        line-height: 2;
+        height: 1%; }
+
+nav a {display: block;
+       color: white;
+       background: red;
+       padding-left: 5px;
+       line-height: 2;
+       border-bottom-color: #06610a;
+       height: 1%; }
+
+nav a:hover {background-color: white; }
+
+nav li {display: inline; }
+
+table {border: 1px solid black; }
+
+thead {color: white;
+       background-color: red;
+       text-align: left; }
+
+tbody {font-family:'OpenDyslexic-Regular', georgia;
+       font-size: 90%; }
+
+table, th, td {border: 1px solid black; 
+	       border-collapse: collapse; }
+               
+
+       
+

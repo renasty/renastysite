@@ -1,0 +1,242 @@
+/* Renasty's CSS file */
+
+
+/* font*/
+@font-face {font-family: 'OpenDyslexic-Regular'; 
+             src: url(OpenDyslexic-Regular.otf);
+             font-weight: normal;
+             font-style: normal;}
+
+/* general background structure */
+body {font-family: 'OpenDyslexic-Regular', "times new roman", arial;
+      font-size: 15px;
+      line-height: 1.5;
+      margin: 0;
+      padding: 0; 
+      background: white url(images/kitchen.jpg); 
+      background-repeat: no-repeat;
+      background-attachment: fixed;}  
+
+/* headings size and font */
+h1,h2,h3,h4 {font-family: 'OpenDyslexic-Regular', georgia, garamond;
+		font-weight: bold; } 
+
+h1 {font-size: 160%; }
+
+h2 {font-size: 160%; }
+
+h3 {font-size: 100%; }
+
+h4 {font-size: 100%; }
+
+p, h1, h2, h3, h4, ol, ul { margin-top: 0;
+			   margin-bottom: 1px; }
+
+/* first quote, has to be its own div to be able to be aligned with the faveartists */
+#quote1 {font-size: 85%;
+	 width: 250px;
+	 text-align: center;
+	 border: 1px solid black;
+         background-color: #9cc287 }
+
+#faveartists { text-align: center;
+	       background-color: white; }
+
+/* this puts first quote and fave artists on one line together, spaced out the way I want */
+#firsthalf {display: flex;
+	    justify-content: center;
+	    gap: 70px;
+	    padding-top: 30px;}
+
+/* second quote, has to be its own div to be able to be aligned with the favesongs */
+#quote2 {font-size: 85%;
+	 width: 250px;
+	 text-align: center;
+	 border: 1px solid black;
+         background-color: #9cc287 }
+
+#favesongs { text-align: center;
+	       background-color: white; }
+
+/* this puts quote 2 and fave songs in one line together, spaced the way I want */
+#secondhalf {display: flex;
+	    justify-content: center;
+	    gap: 70px;
+	    padding-top: 30px;
+	    padding-bottom: 30px; }
+
+/* this makes the images except for a certain image have a border */
+img *:not(.png) { padding: 4px; 
+      border: 1px solid black;
+      background-color: white; }
+
+/* font structure for links */
+ a {color: black; 
+   font-weight: bold;
+   font-size: 75%;
+   text-decoration: none;
+   border-bottom: 2px solid #9cc287; 
+   padding: 0px 0px 0px 0px;} 
+
+/*structure for links once they've been clicked*/
+a:visited { color: black;
+            border-bottom: 1px solid #9cc287; }
+
+/* structure for links when being hovered over */
+a:hover, a:focus, a:active {background-color:#9cc287; 
+			    color: black;
+			    border-bottom-color: #06610a;
+			    padding: 0px 0px 0px 0px; }
+
+/* this is the body of every webpage, deciding what it looks like, how big it is, the background image stays still while the site scrolls, etc */
+#wrapper {width: 800px;
+	  height: auto;  
+          margin-left: 1100px;
+          margin-right: auto;
+          margin-top: 10px;
+          margin-bottom: 0px;
+          background-color: #fcfabb;
+          background-repeat: repeat-y; 
+          background-position: left top; 
+          background-attachment: scroll;
+          border: 3px solid #9cc287; }
+
+/* I made one of the body's wider so everything fit */
+#wrapper2 {width: 900px;
+	  height: auto;  
+          margin-left: 950px;
+          margin-right: auto;
+          margin-top: 10px;
+          margin-bottom: 0px;
+          background-color: #fcfabb;
+          background-repeat: repeat-y; 
+          background-position: left top; 
+          background-attachment: scroll;
+          border: 3px solid #9cc287; }
+
+/* about me colour and border */
+#aboutme {border: 1px solid black;
+	  text-align: center; 
+	  background-color: #9cc287;}
+
+/* dictates the size of the header space */
+header {height: 90px;
+        margin-bottom: 20px; 
+	border-bottom: 3px solid #9cc287; }
+
+header h1, header p {text-indent: -999999px; }
+
+/* dictates what image is used for each pages header*/
+body.photos header { background: white url(images/bannerphotos.png); }
+body.music header { background: white url(images/bannermusic.png); }       
+body.contact header { background: white url(images/bannercontact.png); }          
+body.home header { background: white url(images/bannerhome.png); }
+
+
+article {float: left;
+	 width: 500px;
+	 padding-left: 30px; }
+
+/* dictates how big the footer section is, what colour it is, if it has a border, etc */
+footer {clear: both;
+        padding: 20px;
+        font-size: 75%;
+        height: -5%;
+        background-color:#9cc287;
+        color: #ffffff;
+        border-top: 2px solid #9cc287; }
+
+footer p {margin-bottom: 10px;
+          margin-top: -10px;}
+
+/* dictates the footer links colour */
+footer a:link {color: yellow;}
+
+footer a:hover, footer a:focus, footer a:active {background-color: transparent;
+						 border: none; }
+/* puts the nav menu over to the right side, a certain width */
+nav {float: right;
+     width: 200px;
+     padding-right: 50px; }
+
+
+/*dictates the nav menu's list style */
+nav ul {list-style-type: none;
+        margin-left: 0;
+        padding: 0px 0px 0px 20px;
+        display: block;
+        text-align: right;
+        line-height: 3;
+        height: 1%; }
+
+/* dictates the nav menu's links look*/
+nav a {display: inline-block;
+       color: black;
+       padding: 0px 0px 0px 0px;
+       font-size: 130%;
+       height: 10%; } 
+
+/* dictates the nav menu's links when they are being hovered over */
+nav a:hover {background-color: #9cc287;
+             padding: 0px 0px 0px 0px; }
+
+/* my table border and margin */
+table {border: 1px solid black; 
+       margin-bottom: 20px; }
+
+/* my table's heading size and background colour */
+thead {color: black;
+       background-color: #9cc287;
+       text-align: left;
+       font-size: 90%; }
+
+/* the body of my table font anf background colour */
+tbody {font-family:'OpenDyslexic-Regular', georgia;
+       font-size: 90%; 
+       background-color: white; }
+
+/* all of my table's border and spacing */
+table, th, td {border: 2px solid black; 
+	       border-collapse: collapse;
+               padding-bottom: 4px; 
+               padding-left: 4px;
+	       padding-right: 4px; }
+
+/* this puts all my tiktok stills into a line */           
+#tiktoks {display: flex;
+	  justify-content: center;
+	  gap: 25px;
+	  margin-left: 200px;
+	  margin-top: 20px; }
+
+#singles {margin-left: 200px;}
+
+#ourhouse, #kissme, #original, #whereami {border: 2px solid black; }
+
+/* this puts all the captions under the tiktoks in a line and in line with their images */
+#captions {display: flex;
+	   min-width: 200px;
+	   justify-content: center;
+	   gap: 100px;
+	   margin-left: 35px;
+	   margin-right: auto; 
+	   margin-bottom: 20px}
+
+/* I think you can tell by now, this puts two images that I mde into a div together on the same line as each other */
+#texas {display: flex;
+	justify-content: center;
+	gap: 5px; 
+	margin-left: 120px;}
+
+/* this puts this heading over to the right more and gives it some space beneath it */
+#importantpics {margin-left: 200px;
+	        padding-bottom: 35px; }
+
+/* this puts all the logos on the same line */
+#logos {display: flex;
+        justify-content: center;
+	gap: 10px;
+	margin-left: auto;
+	margin-right: auto;}
+       
+
